@@ -1,0 +1,82 @@
+{
+  "about": "バードウォッチングワールドの配置 v1（2026-12-10、Claude）。座標はメートル、x は東、z は南（北は -z）。y は地面からの高さ。ワールド（src/exhibits の def.at）と平面図（design/plan-v1.png）の元。半径は 3 体の Fable が測った実際の広さ（水・泥・歩く輪）。",
+  "spawn": {"at": [0, 44], "yaw": 0, "note": "森の小道の入口。北を向く。湖も干潟もまだ見えない"},
+  "buildings": [
+    {"key": "center", "name": "ネイチャーセンター", "rect": [-9, 9, 6, 16], "height": 4.5,
+     "doors": {"south": [0, 16], "west": [-9, 11], "east": [9, 11]},
+     "window": {"from": [-7, 6], "to": [7, 6], "faces": "north", "note": "幅 14 m・腰高 0.8 m の大窓。ここで初めて干潟と湖が一度に見える"}},
+    {"key": "hide", "name": "干潟の観察小屋", "rect": [-23, -19, -19, -13], "height": 2.6,
+     "window": {"from": [-19, -18], "to": [-19, -14], "faces": "east", "note": "横長ののぞき窓（高さ 1.1〜1.5 m）。中にいる間は鳥が逃げない"}},
+    {"key": "tower", "name": "湖の展望塔", "rect": [-16, -12, -34, -30], "height": 5.0,
+     "note": "床の高さ 5 m。北 12 m にミサゴの杭、その奥に氷とオオワシ、東に雪原のタンチョウ"},
+    {"key": "domeA", "name": "アジアとパプアの温室", "circle": [28, 11, 10], "height": 9,
+     "doors": {"west": [18, 11], "east": [38, 11]}},
+    {"key": "domeB", "name": "熱帯の森の温室", "circle": [52, 11, 10], "height": 10,
+     "doors": {"west": [42, 11], "north": [52, 1]}},
+    {"key": "plaza", "name": "湖畔の広場", "rect": [28, 40, -36, -28], "height": 0,
+     "note": "外回りと内回りが合流する。締めの見せ場の場所。湖の岸（砂と草の土手、高さ 0.2〜0.32 m）の上"}
+  ],
+  "areas": [
+    {"area": "forest", "name": "入口の森", "polygon": [[-14, 46], [14, 46], [12, 18], [-12, 18]], "note": "常緑樹で視線を切る。鳥の声だけが先に聞こえる"},
+    {"area": "satoyama", "name": "里山の林と小川", "polygon": [[-10, 20], [-50, 20], [-50, -20], [-36, -24], [-24, -8], [-10, 4]]},
+    {"area": "wetland", "name": "干潟", "polygon": [[-20, -24], [12, -24], [14, -2], [-12, 2], [-20, -10]]},
+    {"area": "lake", "name": "湖", "rect": [-60, 60, -160, -25]},
+    {"area": "winter", "name": "雪原", "circle": [24, -18, 7.5]},
+    {"area": "asia", "name": "アジアとパプア（温室）", "circle": [28, 11, 10]},
+    {"area": "tropics", "name": "熱帯の森（温室）", "circle": [52, 11, 10]},
+    {"area": "africa", "name": "アフリカの水辺", "polygon": [[40, -2], [64, -2], [64, -14], [40, -14]]},
+    {"area": "shore", "name": "南の海の岩場", "polygon": [[36, -15], [50, -15], [50, -23], [36, -23]]}
+  ],
+  "paths": [
+    {"key": "arrive", "name": "森の小道", "loop": "arrive", "width": 2.5, "points": [[0, 44], [-2, 34], [2, 24], [0, 16]]},
+    {"key": "outer", "name": "外回り（野外）", "loop": "outer", "width": 2.0,
+     "points": [[-9, 11], [-18, 13], [-28, 11], [-37, 2], [-38, -10], [-32, -20], [-24, -27], [-16, -30], [-12, -30], [0, -30], [16, -30], [28, -31]]},
+    {"key": "hide-walk", "name": "観察小屋への木道", "loop": "outer", "width": 1.4, "raised": 0.4, "points": [[-36, -15], [-23, -16]]},
+    {"key": "inner", "name": "内回り（温室と回廊）", "loop": "inner", "width": 2.2,
+     "points": [[9, 11], [18, 11], [24, 13], [30, 12], [38, 11], [42, 11], [48, 12], [54, 10], [52, 1], [52, -2], [52, -13], [46, -15], [38, -22], [34, -28]]},
+    {"key": "return", "name": "帰り道", "loop": "return", "width": 2.0, "points": [[16, -30], [14, -12], [12, 0], [9, 8]]}
+  ],
+  "exhibits": [
+    {"key": "feeder-suzume", "at": [-14, 16], "yaw": 0, "r": 0.6, "area": "satoyama", "seen": "外回りの最初の 3 m。餌台の上で 3 羽が跳ねる"},
+    {"key": "perch-jobitaki", "at": [-22, 8.5], "yaw": 0, "r": 0.6, "area": "satoyama", "seen": "道の北 3.5 m の杭。おじぎと尾ふり"},
+    {"key": "camellia-enaga", "at": [-24, 16], "yaw": 3.6, "r": 0.6, "area": "satoyama", "seen": "ツバキの木立。ベンチ (-25,13) から 3 m"},
+    {"key": "camellia-mejiro", "at": [-27.5, 17.5], "yaw": 3.4, "r": 0.6, "area": "satoyama"},
+    {"key": "camellia-shijukara", "at": [-30.5, 15.5], "yaw": 3.9, "r": 0.6, "area": "satoyama"},
+    {"key": "ground-kiji", "at": [-44, 6], "yaw": 0, "r": 4.0, "area": "satoyama", "seen": "道の西の草地。道まで 2 m、母衣打ちの音で気づく"},
+    {"key": "riverside", "at": [-44, -12], "yaw": 0, "r": 5.0, "area": "satoyama", "box": [-3.85, 3, -5, 5], "seen": "小川。手前の岸から 3 m、止まり枝は対岸"},
+    {"key": "wade-kosagi", "at": [-8, -6], "yaw": 0, "r": 2.67, "area": "wetland", "seen": "センターの窓から 12 m"},
+    {"key": "pond-karugamo", "at": [5, -7], "yaw": 0, "r": 4.6, "area": "wetland", "seen": "窓のすぐ前の池（窓から 9 m）"},
+    {"key": "wade-hamashigi", "at": [-13, -16], "yaw": 0, "r": 5.6, "area": "wetland", "seen": "観察小屋の窓の真ん前（1〜6 m）"},
+    {"key": "wade-daisagi", "at": [0, -18], "yaw": 0, "r": 3.1, "area": "wetland", "seen": "窓から 24 m、小屋から 19 m、湖畔の道から 9 m"},
+    {"key": "lake", "at": [0, -100], "yaw": 1.5708, "r": 75, "area": "lake", "seen": "湖。西岸の杭・枯れ木・岩が南の岸（展望塔の前）に来る向き。杭は (-12,-44)、枯れ木は (15,-38)"},
+    {"key": "wade-tancho", "at": [24, -18], "yaw": 0, "r": 5.9, "area": "winter", "seen": "湖畔の道から 6〜12 m、広場から 12 m"},
+    {"key": "feeder-buncho", "at": [22, 14.5], "yaw": 0, "r": 0.6, "area": "asia", "seen": "温室 A の入口すぐ"},
+    {"key": "bottlebrush-goshikiseigai", "at": [28, 16.5], "yaw": 2.0, "r": 6.0, "area": "asia"},
+    {"key": "fruit-ofucho", "at": [32, 5.5], "yaw": -1.3, "r": 1.8, "area": "asia"},
+    {"key": "fruit-oniohashi", "at": [47.5, 15.5], "yaw": 2.5, "r": 6.0, "area": "tropics"},
+    {"key": "fruit-rurikongo", "at": [56.5, 6.5], "yaw": -0.8, "r": 6.0, "area": "tropics"},
+    {"key": "wade-hashibiroko", "at": [46, -8], "yaw": 0, "r": 4.63, "area": "africa", "seen": "道の西。待つためのベンチ (49.5,-4)"},
+    {"key": "wade-himeflamingo", "at": [57.5, -8], "yaw": 0, "r": 4.2, "area": "africa", "seen": "道の東。3 羽"},
+    {"key": "pool", "at": [44, -19.5], "yaw": 3.1416, "r": 5.3, "area": "shore", "box": [-4.12, 5.3, -2, 2], "seen": "道から長い側面と水中が見える"}
+  ],
+  "views": [
+    {"key": "v-window", "at": [0, 7], "dir": [0, -1], "fov": 100, "note": "最初の見せ場：干潟の 4 種と、その奥の湖と杭"},
+    {"key": "v-feeder", "at": [-14, 12.5], "dir": [0, 1], "fov": 60, "note": "最初に近くで見る鳥（スズメ）"},
+    {"key": "v-bench", "at": [-25, 12.5], "dir": [0, 1], "fov": 80, "note": "ツバキのベンチ。エナガの群れを待つ"},
+    {"key": "v-river", "at": [-38.5, -12], "dir": [-1, 0], "fov": 70, "note": "対岸の枝のカワセミ"},
+    {"key": "v-hide", "at": [-20, -16], "dir": [1, 0], "fov": 80, "note": "ハマシギが目の前、奥にダイサギ"},
+    {"key": "v-tower", "at": [-14, -32], "dir": [0, -1], "fov": 90, "note": "床 5 m：杭のミサゴ、湖の上の飛び込み、氷のオオワシ"},
+    {"key": "v-dome-a", "at": [24, 12], "dir": [1, 0], "fov": 90, "note": "温室に入った瞬間の暖かさ。インコの木と極楽鳥"},
+    {"key": "v-dome-b", "at": [45, 11], "dir": [1, 0], "fov": 90, "note": "果樹 2 本と頭上の周回"},
+    {"key": "v-africa", "at": [49.5, -4], "dir": [0, -1], "fov": 100, "note": "ベンチ：左にハシビロコウ、右にフラミンゴ"},
+    {"key": "v-pool", "at": [44, -15.5], "dir": [0, -1], "fov": 80, "note": "ペンギンの岸と水中"},
+    {"key": "v-plaza", "at": [34, -32], "dir": [-1, -0.4], "fov": 110, "note": "締め：湖、杭、雪原のタンチョウが一度に見える"}
+  ],
+  "events": [
+    {"key": "e1", "min": 2, "at": [-13, -16], "name": "ハマシギの群れの旋回", "where": "観察小屋の前", "status": "未実装（群れの型が要る）"},
+    {"key": "e2", "min": 6, "at": [-12, -44], "name": "ミサゴの飛び込み", "where": "展望塔の正面の杭から", "status": "未実装（湖の暦を壁時計に合わせる）"},
+    {"key": "e3", "min": 10, "at": [44, -19.5], "name": "ペンギンの散歩", "where": "岩場から広場へ行って戻る", "status": "未実装（散歩の型が要る）"},
+    {"key": "e4", "min": 14, "at": [24, -18], "name": "タンチョウの鳴き合いと舞い", "where": "雪原（湖畔の道と広場から）", "status": "暦では 180 秒ごとに 30 秒。壁時計に合わせるのは未実装"},
+    {"key": "e5", "min": 18, "at": [34, -32], "name": "オオワシの低い横切り", "where": "広場の頭上から湖の氷へ", "status": "未実装"}
+  ]
+}

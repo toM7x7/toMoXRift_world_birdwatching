@@ -1,0 +1,25 @@
+# Dependencies
+node_modules
+
+# Build
+dist
+
+# Captures and measurements (scripts write them here)
+output
+
+# Codex image-tool logs (local paths)
+design/ref/out
+
+# Environment
+.env
+.env.local
+
+# XRift (local world ID metadata; the CLI uses it to update the same world)
+.xrift
+
+# Logs, OS, editors
+*.log
+.DS_Store
+Thumbs.db
+.vscode
+.idea

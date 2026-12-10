@@ -1,0 +1,178 @@
+[
+ {
+  "id": "enaga",
+  "name": "シマエナガ",
+  "h": 0.061,
+  "d": 0.132,
+  "w": 0.047,
+  "file": "enaga"
+ },
+ {
+  "id": "mejiro",
+  "name": "メジロ",
+  "h": 0.065,
+  "d": 0.108,
+  "w": 0.036,
+  "file": "mejiro"
+ },
+ {
+  "id": "suzume",
+  "name": "スズメ",
+  "h": 0.081,
+  "d": 0.137,
+  "w": 0.047,
+  "file": "suzume"
+ },
+ {
+  "id": "shijukara",
+  "name": "シジュウカラ",
+  "h": 0.085,
+  "d": 0.136,
+  "w": 0.045,
+  "file": "shijukara"
+ },
+ {
+  "id": "jobitaki",
+  "name": "ジョウビタキ",
+  "h": 0.09,
+  "d": 0.132,
+  "w": 0.046,
+  "file": "jobitaki"
+ },
+ {
+  "id": "normal_a",
+  "name": "ノーマル文鳥",
+  "h": 0.098,
+  "d": 0.121,
+  "w": 0.045,
+  "file": "buncho"
+ },
+ {
+  "id": "kawasemi",
+  "name": "カワセミ",
+  "h": 0.109,
+  "d": 0.148,
+  "w": 0.061,
+  "file": "kawasemi"
+ },
+ {
+  "id": "hamashigi",
+  "name": "ハマシギ",
+  "h": 0.128,
+  "d": 0.207,
+  "w": 0.078,
+  "file": "hamashigi"
+ },
+ {
+  "id": "goshikiseigai",
+  "name": "ゴシキセイガイインコ",
+  "h": 0.194,
+  "d": 0.268,
+  "w": 0.1,
+  "file": "goshikiseigai"
+ },
+ {
+  "id": "ofucho",
+  "name": "オオフウチョウ",
+  "h": 0.211,
+  "d": 0.749,
+  "w": 0.327,
+  "file": "ofucho"
+ },
+ {
+  "id": "oniohashi",
+  "name": "オニオオハシ",
+  "h": 0.311,
+  "d": 0.583,
+  "w": 0.214,
+  "file": "oniohashi"
+ },
+ {
+  "id": "karugamo",
+  "name": "カルガモ",
+  "h": 0.38,
+  "d": 0.582,
+  "w": 0.23,
+  "file": "karugamo"
+ },
+ {
+  "id": "kiji",
+  "name": "キジ",
+  "h": 0.412,
+  "d": 0.731,
+  "w": 0.196,
+  "file": "kiji"
+ },
+ {
+  "id": "kosagi",
+  "name": "コサギ",
+  "h": 0.415,
+  "d": 0.513,
+  "w": 0.221,
+  "file": "kosagi"
+ },
+ {
+  "id": "misago",
+  "name": "ミサゴ",
+  "h": 0.438,
+  "d": 0.469,
+  "w": 0.213,
+  "file": "misago"
+ },
+ {
+  "id": "rurikongo",
+  "name": "ルリコンゴウインコ",
+  "h": 0.483,
+  "d": 0.817,
+  "w": 0.231,
+  "file": "rurikongo"
+ },
+ {
+  "id": "humboldt",
+  "name": "フンボルトペンギン",
+  "h": 0.503,
+  "d": 0.385,
+  "w": 0.306,
+  "file": "humboldt"
+ },
+ {
+  "id": "daisagi",
+  "name": "ダイサギ",
+  "h": 0.647,
+  "d": 0.629,
+  "w": 0.171,
+  "file": "daisagi"
+ },
+ {
+  "id": "owashi",
+  "name": "オオワシ",
+  "h": 0.651,
+  "d": 0.757,
+  "w": 0.363,
+  "file": "owashi"
+ },
+ {
+  "id": "himeflamingo",
+  "name": "ヒメフラミンゴ",
+  "h": 0.813,
+  "d": 0.546,
+  "w": 0.261,
+  "file": "himeflamingo"
+ },
+ {
+  "id": "tancho",
+  "name": "タンチョウ",
+  "h": 1.102,
+  "d": 1.01,
+  "w": 0.345,
+  "file": "tancho"
+ },
+ {
+  "id": "hashibiroko",
+  "name": "ハシビロコウ",
+  "h": 1.129,
+  "d": 0.698,
+  "w": 0.354,
+  "file": "hashibiroko"
+ }
+]
