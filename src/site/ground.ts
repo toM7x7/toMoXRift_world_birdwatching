@@ -7,6 +7,7 @@
  * (and npx --no-install tsx scripts/bake-ground.ts: the world reads the baked grid, not these functions, for its mesh).
  */
 import layoutJson from '../../design/layout-v3.json'
+import { loadBytes } from '../loadFile'
 
 type P2 = number[]
 interface Exhibit {
@@ -742,11 +743,7 @@ const loads = new Map<string, Promise<GroundGrid>>()
 export function loadGround(baseUrl: string): Promise<GroundGrid> {
   let p = loads.get(baseUrl)
   if (!p) {
-    p = fetch(`${baseUrl}ground.bin`)
-      .then((r) => {
-        if (!r.ok) throw new Error(`ground.bin: HTTP ${r.status}`)
-        return r.arrayBuffer()
-      })
+    p = loadBytes(`${baseUrl}ground.bin`)
       .then((data) => {
         const g = readGround(data)
         if (!g) throw new Error('ground.bin does not match the grid: npx --no-install tsx scripts/bake-ground.ts')

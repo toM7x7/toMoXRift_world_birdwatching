@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import * as THREE from 'three'
 import { SNOW_LINE_KM, mountainGeometry } from './mountainsTerrain'
 import { daylight } from './daylight'
+import { loadBytes } from './loadFile'
 import { viewerAt } from './viewer'
 
 /**
@@ -155,11 +156,7 @@ export function Mountains() {
   useEffect(() => {
     let gone = false
     let built: THREE.BufferGeometry[] | null = null
-    fetch(`${baseUrl}far-mountains.bin`)
-      .then((r) => {
-        if (!r.ok) throw new Error(`HTTP ${r.status}`)
-        return r.arrayBuffer()
-      })
+    loadBytes(`${baseUrl}far-mountains.bin`)
       .then((data) => {
         if (gone) return
         built = mountainGeometry(data, SECTORS)

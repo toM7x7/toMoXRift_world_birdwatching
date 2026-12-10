@@ -2,7 +2,8 @@ import {useFrame,useThree} from '@react-three/fiber'
 import {SpawnPoint,useXRift} from '@xrift/world-components'
 import {useEffect,useMemo,useRef} from 'react'
 import * as THREE from 'three'
-import {addLickBakes} from '@bird/branch'
+import {addLickBakes,type LickBakeFile} from '@bird/branch'
+import {loadJson} from './loadFile'
 import {lightShape,loadLodBake,lodState} from './birdLod'
 import {viewerAt,viewerFrustum} from './viewer'
 import {loadBird,type BirdSource} from '@bird/model'
@@ -288,8 +289,8 @@ function ExhibitSlot({def,noCull,lod}:{def:ExhibitDef;noCull:boolean;lod:'on'|'o
  const gh=useMemo(()=>greenhouseAt(def.at[0],def.at[1]),[def])
  useEffect(()=>{
   let gone=false
-  const bakes=Promise.all((def.bakes??[]).map(name=>fetch(`${baseUrl}${name}`)
-   .then(r=>r.ok?r.json():null).then(addLickBakes).catch(()=>{})))
+  const bakes=Promise.all((def.bakes??[]).map(name=>loadJson<LickBakeFile>(`${baseUrl}${name}`)
+   .then(addLickBakes).catch(()=>{})))
   Promise.all([...def.files.map(f=>loadBird(`${baseUrl}bird-${f}.glb`).then(s=>[f,s] as [string,BirdSource])),bakes])
    .then(all=>{
     const list=all.slice(0,def.files.length) as [string,BirdSource][]

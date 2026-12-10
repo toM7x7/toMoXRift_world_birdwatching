@@ -14,6 +14,7 @@
  * script uses), one a frame, the simplifier loaded only then.
  */
 import * as THREE from 'three'
+import {loadBytes} from './loadFile'
 
 /** about this share of the triangles, unless the shape would move more than LOD_ERROR of its size */
 const LOD_RATIO=0.25
@@ -36,7 +37,7 @@ let savedState:'none'|'loading'|'done'='none'
 export function loadLodBake(url:string){
  if(savedState!=='none')return
  savedState='loading'
- fetch(url).then(r=>r.ok?r.arrayBuffer():null).then(b=>{if(b)readSaved(b)})
+ loadBytes(url).then(b=>readSaved(b))
   .catch(e=>console.warn('bird-watching: '+url,e))
   .finally(()=>{savedState='done';lodState.version++})
 }
